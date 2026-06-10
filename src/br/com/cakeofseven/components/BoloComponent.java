@@ -19,4 +19,7 @@ public class BoloComponent {
         this.camadasDoBolo = new PilhaVetor(maxCamadas);
         this.estaPronto = false;
     }
+    public PilhaVetor getPilha() {
+        return this.camadasDoBolo;
+    }
 }
